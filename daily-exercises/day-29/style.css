@@ -1,3 +1,11 @@
 /* Day 29 TODO: add readable spacing, wrapping, and responsive layout. */
-/* TODO: give keyboard focus a clearly visible style. */
-/* Test at 320 px and 1280 px; do not hide overflow to disguise layout issues. */
+h1 {
+font-weight: bold;
+font-size: 30px;
+}
+
+body {
+    font-size: 16px;
+    gap: 10px;
+    width: 320px;
+}

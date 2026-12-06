@@ -3,16 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 26 — incomplete starter</title>
+  <title>Musical Lessons</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <header><h1>Day 26 — TODO: your own title</h1></header>
+  <header>
+    <h1>Vocal or Instrumental Classes</h1>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
+    <p>From beginner to advanced levels we all can learn to become great at our passion for music.</p>
     <!-- TODO: build the required semantic content and accessible controls/results. -->
-  </main>
+     <form id="lesson-form">
+      <label for="lesson-input"> Lesson List</label>
+      <input type="text" id="lesson-input">
+      <button type="submit">Lesson Search</button>
+     </form>
+     <p id="feedback" aria-live="polite"></p>
+  </header>
+    </main>
   <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
 </body>
 </html>

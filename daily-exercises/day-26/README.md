@@ -1,30 +1,9 @@
-# Day 26: Read a nickname from a form
-
-**Class:** Monday, November 30, 2026
-
-**Assignment:** Part of Assignment 1; this day earns up to 1 of its 5 points.
-
-**Due:** Sunday, December 6, 2026, 10:59 p.m. CST (America/Tegucigalpa).
-
-## Files and run instructions
-
-From the repository root, edit `daily-exercises/day-26/index.html`, `style.css`, and `script.js`. This README and `TESTS.md` stay beside those files. Save everything. Open this folder's `index.html` in a browser from Finder/File Explorer, or follow [the exercise navigation](../index.html). Refresh after edits and use the browser Console. Do not run the DOM script with Node.
-
-## Build it step by step
-
-1. Edit `index.html` in this folder. Add a meaningful page title, heading, fictional activity introduction, and a form. Give the text input a unique ID and an associated visible label. Add a native submit button and a feedback paragraph with `role="status"` or `aria-live="polite"`.
-2. Keep the external stylesheet and deferred script links. Add readable, responsive CSS with visible focus. Use fictional nicknames only.
-3. In `script.js`, select the form, input, and feedback. Listen to the form's `submit` event. Call `event.preventDefault()` inside the handler so Enter and button submission stay on the page.
-4. Read `.value` inside the handler and `.trim()` it. Empty and spaces-only input must give helpful feedback. Your JavaScript must handle those cases, rather than relying only on native `required` validation.
-5. For valid input, display a greeting including the trimmed nickname and your activity through `.textContent`. Do not use `innerHTML`.
-6. Save all files, open this folder's `index.html` in a browser, and run every check in `TESTS.md`. Fix and retest errors. Commit/push your meaningful changes and inspect them on GitHub.
-
 ## Explain your own work
 
-- Fictional activity and own element IDs: TODO
-- Why read the current `.value` inside the handler? TODO
-- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: TODO
-- One issue/repair/retest, or honest no-issue finding: TODO
+- Fictional activity and own element IDs: Vocal or Instrumental Lessons ID Lesson-Form & Lesson-Input
+- Why read the current `.value` inside the handler? So that the handler understands the complete function given. The "lessonInput" is the value that needs the trim.
+- Trace using your own names: `submit → preventDefault → trim → decision → textContent`: Lesson Search → preventDefault → trim → if (""-Lesson must be entered) → return textContent (We can learn "")
+- One issue/repair/retest, or honest no-issue finding: feedback text not appearing after search lesson was clicked on/Added if/return to function so that the textContent would appear properly/retest run and using DevTools everything is running correctly.
 
 ## Ready for review
 
