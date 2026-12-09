@@ -21,12 +21,12 @@ From the repository root, edit `daily-exercises/day-27/index.html`, `style.css`,
 
 ## Explain your own work
 
-- Your starting three titles: TODO
-- Observed starting `.length` and index `0` value: TODO
-- Fourth title added with `.push()` and observed new length: TODO
-- Explain how an array string becomes a DOM list item: TODO
-- Explain why the clear operation is before the loop: TODO
-- Repeat-render observation and any issue/repair: TODO
+- Your starting three titles: Retro 8s, Retro 10s, Retro 3s, Retro 11s
+- Observed starting `.length` and index `0` value: starting length 3 index 0 being first retro shoe
+- Fourth title added with `.push()` and observed new length: retroList.push (Retro 8s)
+- Explain how an array string becomes a DOM list item: array string becomes DOM list item when the string is grouped together being the "object"
+- Explain why the clear operation is before the loop: the operation comes before in order for the loop to function
+- Repeat-render observation and any issue/repair: No issues
 
 ## Ready for review
 

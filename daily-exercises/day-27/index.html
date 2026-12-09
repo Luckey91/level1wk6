@@ -3,16 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 27 — incomplete starter</title>
+  <title>Retros Hot This Season</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
+  </head>
 <body>
-  <header><h1>Day 27 — TODO: your own title</h1></header>
+  <header><h1>Retros Coming In Hot</h1></header>
   <main>
-    <p>Incomplete starter. Follow this folder's README and complete its test record.</p>
-    <!-- TODO: build the required semantic content and accessible controls/results. -->
+    <p>Which Jordan Retros are hot this season for a sneakerhead's collection!</p>
+    <button type="button" id="add-activity">Choose Shoe</button>
+    <section class="card" aria-labelledby="retros-list">
+      <h2 id="retros-list"> Trending Right Now</h2>
+      <p id="result-status" aria-live="polite"></p>
+      <ul id="retro-list"></ul>
+      <li>Retro 11s aka Space Jam</li>
+      <li>Retro 8s aka Knicks</li>
+      <li>Retro 3s aka Middle East</li>
+      <li>Retro 10s aka Sacramento</li>
+    </section>
   </main>
-  <footer><p><a href="../index.html">Back to daily exercises</a></p></footer>
+  <footer>
+    <p>From one sneakerhead to another definitely worth the cop!</p>
+    <a href="../index.html">Back to daily exercises</a>
+  </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
