@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Favs</title>
+    <link rel="stylesheet" href="style.css">
+   </head>
+<body>
+    <header>
+        <h1>Character Facts 101</h1>
+    </header>
+    <main>
+        <p>We all have favorite characters so why not showcase my own for a discussion piece!</p>
+        <section class="card" aria-labelledby="character-title"></section>
+        <h2 id="character-title">Character Choice</h2>
+        <form id="fav-form">
+            <label for="fav-search">Fact Lookup</label>
+            <input id="fav-search" type="search" autocomplete="off" placeholder="superman">
+            <button type="submit">Submit</button>
+        </form>
+        <p id="search-help"></p>
+        <p id="results-status" aria-live="polite"></p>
+        <ul id="character-favs">
+        <li>Superman, Flight, 1978</li>
+        <li>Batman, Martial Arts, 1966</li>
+        <li>Static Shock, Voltage, 2000</li>
+        </ul>
+    </main>
+    <footer>
+        <p><a href="../index.html">Back to Week 6</a></p> 
+        <script src="script.js" defer></script>
+    </footer>
+</body>
+</html>
